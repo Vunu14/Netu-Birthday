@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 18th Birthday, Netu!! — A Keepsake Anthology</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cormorant Garamond, Lora, Pinyon Script, Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        parchment: {
+                            50: '#FAF6EE',
+                            100: '#F4ECE0',
+                            200: '#E8DEC8',
+                            300: '#D6C5A7',
+                            400: '#B8A07E',
+                        },
+                        sepia: {
+                            800: '#3D2E24',
+                            900: '#2A1F18',
+                        },
+                        burgundy: {
+                            600: '#7D2E38',
+                            700: '#632029',
+                            800: '#4A151C',
+                        },
+                        sage: {
+                            500: '#6B7D65',
+                            600: '#53634E',
+                            700: '#3E4B3A',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        body: ['"Lora"', 'Georgia', 'serif'],
+                        script: ['"Pinyon Script"', 'cursive'],
+                        mono: ['"Space Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Tactile Aged Parchment Texture & Grain Overlay */
+        body {
+            background-color: #F4ECE0;
+            color: #2A1F18;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(214, 197, 167, 0.45) 0px, transparent 55%),
+                radial-gradient(at 85% 30%, rgba(125, 46, 56, 0.06) 0px, transparent 50%),
+                radial-gradient(at 50% 85%, rgba(107, 125, 101, 0.08) 0px, transparent 60%);
+            overflow-x: hidden;
+        }
+
+        /* Subtle SVG Noise Texture for Paper Feel */
+        .paper-grain::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 40;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+
+        /* Antique Bookplate / Deckle Paper Shadow */
+        .keepsake-paper {
+            background-color: #FAF6EE;
+            background-image: linear-gradient(to bottom right, rgba(255,255,255,0.6), rgba(232,222,200,0.4));
+            box-shadow:
+                0 12px 32px -8px rgba(42, 31, 24, 0.16),
+                0 2px 6px rgba(42, 31, 24, 0.08),
+                inset 0 0 40px rgba(214, 197, 167, 0.35);
+            border: 1px solid rgba(184, 160, 126, 0.45);
+        }
+
+        /* Vintage Wax Seal Styling */
+        .wax-seal {
+            background: radial-gradient(circle at 32% 30%, #963844, #632029 65%, #421118 100%);
+            box-shadow:
+                0 8px 20px rgba(66, 17, 24, 0.45),
+                inset 0 2px 4px rgba(255, 210, 215, 0.3),
+                inset 0 -3px 6px rgba(30, 5, 8, 0.6);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .wax-seal:hover {
+            transform: scale(1.05) rotate(-2deg);
+            box-shadow:
+                0 12px 26px rgba(66, 17, 24, 0.55),
+                inset 0 2px 5px rgba(255, 210, 215, 0.4),
+                inset 0 -3px 6px rgba(30, 5, 8, 0.6);
+        }
+        .wax-seal:active {
+            transform: scale(0.97);
+        }
+
+        /* Vintage Sepia Photo Filter */
+        .vintage-photo {
+            filter: sepia(0.22) contrast(1.04) brightness(0.98) saturate(0.92);
+            transition: filter 0.4s ease, transform 0.4s ease;
+        }
+        .vintage-photo-frame:hover .vintage-photo {
+            filter: sepia(0.08) contrast(1.02) brightness(1) saturate(1);
+        }
+
+        /* Washi Tape Strip */
+        .washi-tape {
+            background-color: rgba(107, 125, 101, 0.32);
+            backdrop-filter: blur(1px);
+            box-shadow: 0 1px 2px rgba(42, 31, 24, 0.1);
+            border-left: 1px dashed rgba(250, 246, 238, 0.5);
+            border-right: 1px dashed rgba(250, 246, 238, 0.5);
+        }
+
+        /* Smooth Letter Transition */
+        @keyframes fadeInPaper {
+            0% {
+                opacity: 0;
+                transform: translateY(14px) scale(0.985);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .animate-letter-enter {
+            animation: fadeInPaper 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Gentle Floating Scroll Cue */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(6px); }
+        }
+        .animate-float {
+            animation: gentleFloat 2.8s ease-in-out infinite;
+        }
+
+        /* Interactive Polaroid Card Hover Effect */
+        .polaroid-card-interactive {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .polaroid-card-interactive:hover {
+            box-shadow: 0 14px 28px -8px rgba(99, 32, 41, 0.24), 0 4px 10px rgba(42, 31, 24, 0.1);
+            border-color: rgba(125, 46, 56, 0.65);
+        }
+    </style>
+</head>
+<body class="paper-grain font-body antialiased selection:bg-burgundy-700 selection:text-parchment-50">
+
+    <!-- Full-Screen Canvas for Falling Rose & Wildflower Petals -->
+    <canvas id="petal-canvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>
+
+    <!-- Hidden File Inputs -->
+    <input type="file" id="single-photo-upload" accept="image/*" class="hidden">
+    <input type="file" id="single-slide-upload" accept="image/*" class="hidden">
+    <input type="file" id="local-photos-input" accept="image/*" multiple class="hidden">
+    <input type="file" id="local-folder-input" accept="image/*" webkitdirectory directory multiple class="hidden">
+
+    <!-- Subtle Floating Toggle for Customizable Vintage Photo Slots -->
+    <div class="fixed bottom-4 right-4 z-40">
+        <button id="photo-toggle-btn"
+                title="Hide or Show Vintage Photo Slots"
+                class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-parchment-100/90 backdrop-blur-sm border border-parchment-400/60 text-sepia-800 text-xs font-display tracking-wider uppercase shadow-md hover:bg-parchment-200 transition cursor-pointer">
+            <svg class="w-3.5 h-3.5 text-burgundy-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+            </svg>
+            <span id="photo-toggle-label">Hide Photo Slots</span>
+        </button>
+    </div>
+
+    <!-- =====================================================================
+         SECTION 1: FULL-VIEWPORT HERO SECTION
+         ===================================================================== -->
+    <header id="hero" class="relative min-h-screen w-full flex flex-col items-center justify-center px-6 py-12 overflow-hidden">
+
+        <!-- Ornate Vintage Double-Line Border Frame -->
+        <div class="absolute inset-4 sm:inset-8 md:inset-12 border border-parchment-400/50 rounded-2xl pointer-events-none">
+            <div class="absolute inset-1.5 border border-burgundy-700/20 rounded-xl"></div>
+
+            <!-- Botanical Corner Flourishes -->
+            <svg class="absolute -top-2 -left-2 w-20 h-20 sm:w-28 sm:h-28 text-sage-600/75" viewBox="0 0 120 120" fill="none">
+                <path d="M12 108C12 52 52 12 108 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M18 85C22 50 50 22 85 18" stroke="#632029" stroke-width="1.3"/>
+                <path d="M35 45C24 42 20 32 28 26C36 20 42 32 35 45Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 33C45 22 54 16 62 22C70 28 60 36 48 33Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M27 62C17 60 14 50 22 45C30 40 34 51 27 62Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <circle cx="22" cy="22" r="3.5" fill="#7D2E38" fill-opacity="0.7"/>
+            </svg>
+            <svg class="absolute -top-2 -right-2 w-20 h-20 sm:w-28 sm:h-28 text-sage-600/75 transform scale-x-[-1]" viewBox="0 0 120 120" fill="none">
+                <path d="M12 108C12 52 52 12 108 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M18 85C22 50 50 22 85 18" stroke="#632029" stroke-width="1.3"/>
+                <path d="M35 45C24 42 20 32 28 26C36 20 42 32 35 45Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 33C45 22 54 16 62 22C70 28 60 36 48 33Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M27 62C17 60 14 50 22 45C30 40 34 51 27 62Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <circle cx="22" cy="22" r="3.5" fill="#7D2E38" fill-opacity="0.7"/>
+            </svg>
+            <svg class="absolute -bottom-2 -left-2 w-20 h-20 sm:w-28 sm:h-28 text-sage-600/75 transform scale-y-[-1]" viewBox="0 0 120 120" fill="none">
+                <path d="M12 108C12 52 52 12 108 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M18 85C22 50 50 22 85 18" stroke="#632029" stroke-width="1.3"/>
+                <path d="M35 45C24 42 20 32 28 26C36 20 42 32 35 45Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 33C45 22 54 16 62 22C70 28 60 36 48 33Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M27 62C17 60 14 50 22 45C30 40 34 51 27 62Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <circle cx="22" cy="22" r="3.5" fill="#7D2E38" fill-opacity="0.7"/>
+            </svg>
+            <svg class="absolute -bottom-2 -right-2 w-20 h-20 sm:w-28 sm:h-28 text-sage-600/75 transform scale-[-1]" viewBox="0 0 120 120" fill="none">
+                <path d="M12 108C12 52 52 12 108 12" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M18 85C22 50 50 22 85 18" stroke="#632029" stroke-width="1.3"/>
+                <path d="M35 45C24 42 20 32 28 26C36 20 42 32 35 45Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M48 33C45 22 54 16 62 22C70 28 60 36 48 33Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <path d="M27 62C17 60 14 50 22 45C30 40 34 51 27 62Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1"/>
+                <circle cx="22" cy="22" r="3.5" fill="#7D2E38" fill-opacity="0.7"/>
+            </svg>
+        </div>
+
+        <!-- Centerpiece Typography & Oval Cameo Portrait -->
+        <div class="relative z-10 max-w-3xl mx-auto text-center flex flex-col items-center">
+
+            <!-- Vintage Oval Cameo Locket Portrait -->
+            <div id="hero-photo-slot" class="photo-slot mb-6 transition-all duration-500">
+                <div class="vintage-photo-frame group relative w-24 h-28 sm:w-28 sm:h-32 mx-auto rounded-[50%] p-1.5 bg-gradient-to-b from-parchment-300 via-parchment-200 to-parchment-400 shadow-lg border border-burgundy-700/30">
+                    <div class="relative w-full h-full rounded-[50%] overflow-hidden border border-sepia-800/30">
+                        <img id="hero-cameo-photo"
+                             src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&q=80"
+                             onerror="this.src='https://placehold.co/240x280/E8DEC8/3D2E24?text=Netu'"
+                             alt="Netu portrait"
+                             class="vintage-photo w-full h-full object-cover">
+                    </div>
+                    <button type="button"
+                            onclick="triggerSinglePhotoUpload('hero-cameo-photo')"
+                            title="Upload hero cameo photo"
+                            class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-burgundy-700 text-parchment-50 border border-parchment-100 shadow flex items-center justify-center hover:bg-burgundy-800 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <span class="font-mono uppercase tracking-[0.28em] text-[11px] sm:text-xs text-sage-700 font-bold mb-3">
+                Chapter XVIII &bull; A Keepsake Anthology
+            </span>
+
+            <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-semibold text-sepia-900 leading-[1.08] tracking-tight">
+                Happy 18th Birthday,
+                <span class="block font-script text-6xl sm:text-7xl md:text-8xl text-burgundy-700 font-normal mt-1">
+                    Netu!!
+                </span>
+            </h1>
+
+            <p class="mt-5 font-body italic text-base sm:text-lg text-sepia-800/85 max-w-xl leading-relaxed">
+                Eighteen years of laughter, mischief, and warmth—gathered here in one small corner of paper and pressed petals.
+            </p>
+
+            <a href="#bouquet-section"
+               class="mt-8 inline-flex items-center gap-2 px-6 py-3 rounded-full border border-burgundy-700/35 bg-parchment-100/90 text-burgundy-700 font-display text-sm sm:text-base tracking-wide hover:bg-burgundy-700 hover:text-parchment-50 transition shadow-sm">
+                <span>Unseal Your Keepsake</span>
+                <svg class="w-4 h-4 animate-float" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7"></path>
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         SECTION 2: WAX-SEAL BOUQUET & POLAROID 18-PHOTO SLIDESHOW TRIGGER
+         ===================================================================== -->
+    <section id="bouquet-section" class="relative py-20 sm:py-28 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="font-mono uppercase tracking-[0.25em] text-xs text-sage-700 font-bold">
+                Pressed Botanicals &amp; Memories
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-sepia-900 font-semibold mt-2">
+                Break the Wax Seal
+            </h2>
+            <p id="seal-helper-text" class="mt-3 font-body italic text-sm sm:text-base text-sepia-800/75">
+                Tap the wax seal below for a shower of petals &amp; to reveal your bouquet.
+            </p>
+
+            <!-- Interactive Wax Seal Button -->
+            <div class="mt-8 flex justify-center">
+                <button id="wax-seal-btn"
+                        type="button"
+                        aria-label="Break wax seal and shower petals"
+                        class="wax-seal w-24 h-24 sm:w-28 sm:h-28 rounded-full flex flex-col items-center justify-center text-parchment-50 border-2 border-burgundy-800/60 cursor-pointer">
+                    <span class="font-script text-3xl sm:text-4xl leading-none">N</span>
+                    <span class="font-mono text-[9px] uppercase tracking-[0.2em] mt-0.5 opacity-85">XVIII</span>
+                </button>
+            </div>
+
+            <!-- Revealed Botanical Bouquet & Polaroid Trigger -->
+            <div id="bouquet-reveal-container" class="hidden opacity-0 transition-opacity duration-700 mt-12">
+                <div class="keepsake-paper rounded-2xl p-6 sm:p-10 max-w-3xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+
+                        <!-- Vintage Botanical Bouquet SVG Illustration -->
+                        <div class="md:col-span-6 flex flex-col items-center">
+                            <svg viewBox="0 0 260 280" class="w-56 sm:w-64 h-auto drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Stems -->
+                                <path d="M130 245C126 195 108 155 82 118" stroke="#53634E" stroke-width="2.6" stroke-linecap="round"/>
+                                <path d="M130 245C130 190 130 140 130 78" stroke="#3E4B3A" stroke-width="2.8" stroke-linecap="round"/>
+                                <path d="M130 245C134 195 152 155 178 118" stroke="#53634E" stroke-width="2.6" stroke-linecap="round"/>
+                                <path d="M130 245C118 205 92 178 62 158" stroke="#6B7D65" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M130 245C142 205 168 178 198 158" stroke="#6B7D65" stroke-width="2" stroke-linecap="round"/>
+                                <!-- Leaves -->
+                                <path d="M98 158C80 154 70 140 78 130C88 122 102 138 98 158Z" fill="#6B7D65" fill-opacity="0.75"/>
+                                <path d="M162 158C180 154 190 140 182 130C172 122 158 138 162 158Z" fill="#6B7D65" fill-opacity="0.75"/>
+                                <path d="M116 128C100 120 96 104 108 98C120 94 126 112 116 128Z" fill="#53634E" fill-opacity="0.8"/>
+                                <path d="M144 128C160 120 164 104 152 98C140 94 134 112 144 128Z" fill="#53634E" fill-opacity="0.8"/>
+                                <!-- Center Burgundy Rose -->
+                                <circle cx="130" cy="76" r="24" fill="#7D2E38"/>
+                                <circle cx="130" cy="76" r="16" fill="#9E4752"/>
+                                <circle cx="130" cy="76" r="8" fill="#632029"/>
+                                <!-- Left Blush Rose -->
+                                <circle cx="84" cy="112" r="20" fill="#C98A8E"/>
+                                <circle cx="84" cy="112" r="12" fill="#E0B0B3"/>
+                                <circle cx="84" cy="112" r="6" fill="#9E4752"/>
+                                <!-- Right Cream Blossom -->
+                                <circle cx="176" cy="112" r="20" fill="#E8DEC8" stroke="#B8A07E" stroke-width="1"/>
+                                <circle cx="176" cy="112" r="11" fill="#FAF6EE"/>
+                                <circle cx="176" cy="112" r="5" fill="#B8A07E"/>
+                                <!-- Ribbon Wrap -->
+                                <path d="M108 212C122 204 138 204 152 212L146 226C136 220 124 220 114 226L108 212Z" fill="#7D2E38"/>
+                                <path d="M122 222L108 258" stroke="#7D2E38" stroke-width="5" stroke-linecap="round"/>
+                                <path d="M138 222L152 258" stroke="#7D2E38" stroke-width="5" stroke-linecap="round"/>
+                            </svg>
+
+                            <button id="shower-again-btn"
+                                    type="button"
+                                    class="mt-4 px-4 py-1.5 rounded-full border border-burgundy-700/35 text-burgundy-700 font-display text-xs tracking-wide hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                                Shower Petals Again
+                            </button>
+                        </div>
+
+                        <!-- Polaroid Card Trigger for the 18-Photo Slideshow -->
+                        <div class="md:col-span-6 flex flex-col items-center">
+                            <div id="bouquet-polaroid-card"
+                                 role="button"
+                                 tabindex="0"
+                                 aria-label="Open 18-photo birthday slideshow"
+                                 class="polaroid-card-interactive relative bg-[#FAF7F2] p-3.5 pb-6 rounded-lg border-2 border-parchment-300 shadow-md transform rotate-1 max-w-[260px] w-full cursor-pointer">
+                                <div class="washi-tape absolute -top-2.5 left-1/2 -translate-x-1/2 w-16 h-5 -rotate-2 z-10"></div>
+                                <div class="aspect-[4/3] w-full rounded overflow-hidden border border-sepia-800/20 bg-parchment-200 flex flex-col items-center justify-center p-4 text-center">
+                                    <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-burgundy-700 font-bold mb-1">
+                                        18 Photographs
+                                    </span>
+                                    <p class="font-display text-xl font-semibold text-sepia-900">
+                                        Open the Memory Reel
+                                    </p>
+                                    <p class="font-body italic text-xs text-sepia-800/75 mt-1">
+                                        From Year 01 to Chapter XVIII
+                                    </p>
+                                </div>
+                                <p class="font-script text-2xl text-burgundy-700 text-center mt-3 leading-none">
+                                    Tap to open slideshow
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: SEQUENTIAL KEEPSAKE LETTER
+         ===================================================================== -->
+    <section id="letters-section" class="relative py-20 sm:py-28 px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="font-mono uppercase tracking-[0.25em] text-xs text-sage-700 font-bold">
+                    Sealed With Love
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-sepia-900 font-semibold mt-2">
+                    Letters Held in Trust
+                </h2>
+            </div>
+
+            <article id="letter-card" class="keepsake-paper relative rounded-2xl p-6 sm:p-10 md:p-12">
+                <div class="flex items-center justify-end">
+                    <span id="letter-counter" class="hidden font-display uppercase tracking-[0.2em] text-xs text-sepia-800/70 mt-1">
+                        Letter 1 of 1
+                    </span>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between border-b border-parchment-300 pb-4 mb-6 gap-2">
+                    <div>
+                        <span id="letter-relation" class="hidden text-xs font-display uppercase tracking-widest text-sage-700 font-semibold"></span>
+                        <h3 id="letter-greeting" class="font-display italic text-2xl sm:text-3xl text-sepia-900 mt-0.5">
+                            Happy Birthday Netuu!!
+                        </h3>
+                    </div>
+                    <span id="letter-postmark" class="font-display italic text-sm text-burgundy-700/80">
+                        Chapter XVIII &bull; Family
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                    <div id="letter-body" class="md:col-span-8 space-y-4 text-sepia-900/90 text-base sm:text-lg leading-relaxed font-body"></div>
+
+                    <div class="photo-slot md:col-span-4 flex flex-col items-center md:items-end">
+                        <div class="vintage-photo-frame bg-parchment-100 p-2.5 pb-4 rounded-lg border border-parchment-400/60 shadow-sm transform -rotate-1 max-w-[200px] w-full">
+                            <div class="aspect-square w-full overflow-hidden rounded border border-sepia-800/20">
+                                <img id="letter-photo"
+                                     src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&q=80"
+                                     onerror="this.src='https://placehold.co/300x300/E8DEC8/3D2E24?text=Keepsake'"
+                                     alt="Sender memory"
+                                     class="vintage-photo w-full h-full object-cover">
+                            </div>
+                            <p id="letter-photo-caption" class="font-display italic text-xs text-center text-sepia-800/80 mt-2">
+                                Our pride &amp; joy
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-4 text-right">
+                    <p id="letter-closing" class="font-display italic text-lg text-sepia-800">
+                        Once again HAPPY BIRTHDAYYY!!
+                    </p>
+                    <p id="letter-signature" class="font-script text-3xl sm:text-4xl text-burgundy-700 mt-1">
+                        Family
+                    </p>
+                </div>
+            </article>
+
+            <!-- Navigation Controls Below Active Letter Card -->
+            <div class="mt-8 hidden flex-col sm:flex-row items-center justify-between gap-4 px-2">
+                <button id="prev-letter-btn"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-sepia-800/30 bg-parchment-100/80 text-sepia-800 font-display text-sm tracking-wide hover:bg-parchment-200 disabled:opacity-35 disabled:pointer-events-none transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                    <span>Previous Letter</span>
+                </button>
+
+                <div id="letter-dots" class="flex items-center gap-2.5" aria-label="Letter progress"></div>
+
+                <button id="next-letter-btn"
+                        class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-burgundy-700 text-parchment-50 font-display text-base tracking-wide shadow-md hover:bg-burgundy-800 active:scale-[0.99] transition cursor-pointer">
+                    <span id="next-btn-label">Next</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Final Celebration Banner -->
+            <div id="finale-banner" class="hidden mt-10 text-center p-6 sm:p-8 rounded-2xl bg-sage-700/10 border border-sage-600/30">
+                <p class="font-script text-3xl sm:text-4xl text-burgundy-700 mb-2">
+                    Here’s to your eighteenth chapter, Netu
+                </p>
+                <p class="font-display text-sepia-900 text-base sm:text-lg max-w-lg mx-auto mb-5">
+                    Every letter above is a reminder of how deeply you are cherished today and always.
+                </p>
+                <button id="replay-letters-btn" class="px-5 py-2 rounded-full border border-burgundy-700/40 text-burgundy-700 font-display text-sm hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                    Read Letters From the Beginning
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER
+         ===================================================================== -->
+    <footer class="py-12 text-center border-t border-parchment-300/70 text-sepia-800/70 font-display text-sm">
+        <p class="italic">Bound with love for Netu’s 18th Birthday &bull; Keepsake Edition</p>
+    </footer>
+
+    <!-- =====================================================================
+         18-PHOTO VINTAGE SCRAPBOOK SLIDESHOW MODAL (#slideshow-modal)
+         ===================================================================== -->
+    <div id="slideshow-modal"
+         class="fixed inset-0 z-50 hidden opacity-0 transition-opacity duration-500 bg-sepia-900/90 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 overflow-y-auto"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="slideshow-modal-title">
+
+        <div class="keepsake-paper relative w-full max-w-4xl rounded-2xl p-4 sm:p-7 md:p-8 shadow-2xl border-2 border-parchment-400/70 my-auto">
+
+            <!-- Top Album Header -->
+            <div class="flex items-center justify-between gap-3 pb-4 mb-4 border-b border-parchment-300">
+                <div>
+                    <span class="font-mono uppercase tracking-[0.2em] text-[11px] text-sage-700 font-bold block">
+                        Archive Anthology &bull; Chapter 01 to 18
+                    </span>
+                    <h3 id="slideshow-modal-title" class="font-display text-xl sm:text-2xl text-sepia-900 font-semibold">
+                        Eighteen Years of <span class="italic text-burgundy-700">Netu</span>
+                    </h3>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <span id="slide-counter-badge" class="font-mono text-xs px-2.5 py-1 rounded-full bg-parchment-200 text-sepia-900 border border-parchment-400/50">
+                        1 / 18
+                    </span>
+
+                    <button id="close-slideshow-btn"
+                            aria-label="Close Slideshow"
+                            class="w-9 h-9 rounded-full border border-sepia-800/30 bg-parchment-100 text-sepia-900 flex items-center justify-center hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Prominent Local Folder / Multi-File Relinker Banner -->
+            <div class="mb-4 rounded-xl bg-parchment-100/95 border border-burgundy-700/25 p-3.5 sm:p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <div class="space-y-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="font-display font-semibold text-sm sm:text-base text-sepia-900">
+                            Load / Relink Your 18 Photos
+                        </span>
+                        <span id="linked-photos-status" class="font-mono text-[11px] px-2 py-0.5 rounded-full bg-parchment-200 text-burgundy-700 border border-burgundy-700/20">
+                            0 / 18 linked locally
+                        </span>
+                    </div>
+                    <p class="text-[11px] sm:text-xs text-sepia-800/80 leading-relaxed">
+                        Uploaded chat images aren’t stored as public URLs or base64 inside this standalone HTML preview, so they show as numbered keepsake cards until linked. Select your 18 files (or folder) below—matching filenames are auto-paired, and any extra files fill in order 1–18.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button id="upload-photos-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-burgundy-700 text-parchment-50 font-display text-xs sm:text-sm tracking-wide hover:bg-burgundy-800 transition shadow-sm cursor-pointer">
+                        <span>Select 18 Photos</span>
+                    </button>
+                    <button id="upload-folder-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-sepia-800/35 bg-parchment-50 text-sepia-900 font-display text-xs sm:text-sm hover:bg-parchment-200 transition cursor-pointer">
+                        <span>Pick Folder</span>
+                    </button>
+                    <button id="clear-saved-photos-btn"
+                            type="button"
+                            title="Clear saved photos from browser storage"
+                            class="hidden inline-flex items-center gap-1 px-3 py-2 rounded-full border border-burgundy-700/30 bg-parchment-50 text-burgundy-700 font-display text-xs hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                        <span>Clear Saved</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Framed Scrapbook Slide Stage -->
+            <div class="relative bg-[#EDE2D0] rounded-xl p-4 sm:p-6 border border-parchment-400/60 shadow-inner">
+
+                <!-- Auto-play Progress Bar -->
+                <div class="w-full h-1 bg-parchment-300/80 rounded-full overflow-hidden mb-4">
+                    <div id="slide-progress-bar" class="h-full bg-burgundy-700 transition-all duration-100 ease-linear" style="width: 0%;"></div>
+                </div>
+
+                <!-- Previous & Next Slide Side Arrows -->
+                <button id="prev-slide-btn"
+                        aria-label="Previous Photo"
+                        class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-parchment-50/95 border border-parchment-400 text-sepia-900 shadow-md flex items-center justify-center hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+
+                <button id="next-slide-btn"
+                        aria-label="Next Photo"
+                        class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-parchment-50/95 border border-parchment-400 text-sepia-900 shadow-md flex items-center justify-center hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+
+                <!-- Centered Tilted Vintage Polaroid Mat -->
+                <div id="slide-stage" class="max-w-lg mx-auto">
+                    <div class="relative bg-[#FAF7F2] p-3.5 sm:p-5 pb-6 rounded-lg shadow-lg border border-parchment-300 transform -rotate-[0.6deg] transition-all duration-500">
+
+                        <div class="washi-tape absolute -top-2.5 left-6 w-16 h-5 -rotate-6 z-10"></div>
+                        <div class="washi-tape absolute -top-2.5 right-6 w-16 h-5 rotate-6 z-10"></div>
+
+                        <div class="relative aspect-[4/3] w-full overflow-hidden rounded bg-parchment-100 border border-sepia-800/20 flex items-center justify-center">
+                            <img id="slide-image"
+                                 src=""
+                                 alt="Memory slide"
+                                 class="vintage-photo w-full h-full object-cover hidden">
+
+                            <!-- Numbered 1–18 Vintage Placeholder Card -->
+                            <div id="slide-placeholder" class="w-full h-full flex flex-col items-center justify-center p-5 sm:p-6 text-center bg-gradient-to-br from-parchment-50 via-parchment-100 to-parchment-200">
+                                <span id="placeholder-number-badge" class="font-mono text-[11px] uppercase tracking-[0.22em] px-3 py-0.5 rounded-full bg-burgundy-700/10 text-burgundy-700 border border-burgundy-700/25 mb-2.5">
+                                    Keepsake #01 / 18
+                                </span>
+                                <p id="placeholder-chapter-title" class="font-display text-xl sm:text-2xl text-sepia-900 font-semibold">
+                                    Baby swaddled sleeping
+                                </p>
+                                <p id="placeholder-filename" class="font-mono text-[10px] sm:text-[11px] text-sepia-800/80 bg-parchment-200/80 px-2.5 py-1 rounded mt-2 break-all max-w-full">
+                                    2A8A9A77-0782-4AEC-BFAC-BDB883693D99_1_102_o.jpg
+                                </p>
+                                <button type="button"
+                                        id="placeholder-relink-btn"
+                                        class="mt-3 text-xs font-display italic underline text-burgundy-700 hover:text-burgundy-800 cursor-pointer">
+                                    Relink this photo from device
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Chapter Header & Handwritten-Style Caption Underneath -->
+                        <div class="mt-3.5 text-center px-2">
+                            <p id="slide-chapter-label" class="font-mono text-[11px] uppercase tracking-[0.2em] text-burgundy-700 font-bold mb-1">
+                                CHAPTER 01 &mdash; First Steps &amp; Laughter
+                            </p>
+                            <p id="slide-caption" class="font-script text-2xl sm:text-3xl text-sepia-900 leading-snug">
+                                Baby swaddled sleeping
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Controls: Auto-Play Toggle, 18-Dot Strip & Skip to Letters -->
+            <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+
+                <div class="flex items-center gap-2">
+                    <button id="toggle-autoplay-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sage-600 text-parchment-50 font-display text-xs tracking-wide hover:bg-sage-700 transition cursor-pointer">
+                        <span id="autoplay-icon">&#10074;&#10074;</span>
+                        <span id="autoplay-label">Pause</span>
+                    </button>
+
+                    <button id="skip-to-letters-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-sepia-800/30 text-sepia-800 font-display text-xs hover:bg-parchment-200 transition cursor-pointer">
+                        <span>Go to Letters &rarr;</span>
+                    </button>
+
+                    <button id="toggle-reorder-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-burgundy-700/40 bg-parchment-50 text-burgundy-700 font-display text-xs font-semibold hover:bg-burgundy-700 hover:text-parchment-50 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <span>Arrange / Reorder</span>
+                    </button>
+                </div>
+
+                <div id="slide-dots-strip" class="flex flex-wrap items-center justify-center gap-1.5 max-w-md" aria-label="18 Photo Slides"></div>
+            </div>
+
+            <!-- Collapsible Arrange / Reorder Drawer (All 18 Slots) -->
+            <div id="reorder-drawer" class="hidden mt-4 pt-4 border-t border-parchment-300">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div>
+                        <h4 class="font-display font-semibold text-sm sm:text-base text-sepia-900">
+                            Arrange All 18 Slides in Order
+                        </h4>
+                        <p class="text-[11px] text-sepia-800/75 font-mono">
+                            Use &larr; / &rarr; to swap slots, or snap back to your locked 1&ndash;18 sequence.
+                        </p>
+                    </div>
+                    <button id="sort-locked-btn"
+                            type="button"
+                            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-burgundy-700 text-parchment-50 font-display text-xs tracking-wide hover:bg-burgundy-800 transition shadow-sm cursor-pointer">
+                        <span>Sort by Locked Sequence</span>
+                    </button>
+                </div>
+
+                <div id="reorder-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 max-h-64 overflow-y-auto pr-1"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * ===================================================================
+         * 1. SEQUENTIAL KEEPSAKE LETTERS
+         * ===================================================================
+         */
+        const KEEPSAKE_LETTERS = [
+            {
+                relation: "",
+                greeting: "Happy Birthday Netuu!!",
+                postmark: "Chapter XVIII • Family",
+                paragraphs: [
+                    "You're finally 18 now (tho it's not as really exciting as I thought it would be (Vrunda)). Anyway now you're officially an adult now but that does not change a thing for any of us. To us you're still the same Netram. The one who would go tease her dad and grandparents and mimic her mom in the best way possible😂.",
+                    "Every moment spent with you has been a blast for all of us and the house definitely feels a lot more quiet without you. Enjoy your day, have a lot fun and make amazing memories queen!!"
+                ],
+                closing: "Once again HAPPY BIRTHDAYYY!!",
+                signature: "Family",
+                photo: "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&q=80",
+                photoCaption: "Our pride & joy"
+            }
+        ];
+
+        /**
+         * ===================================================================
+         * 2. PHOTO SLOT TOGGLE & SINGLE PHOTO UPLOADER
+         * ===================================================================
+         */
+        const photoToggleBtn = document.getElementById('photo-toggle-btn');
+        const photoToggleLabel = document.getElementById('photo-toggle-label');
+        const singlePhotoUploadInput = document.getElementById('single-photo-upload');
+        let arePhotoSlotsVisible = true;
+        let activeTargetImgId = null;
+
+        photoToggleBtn.addEventListener('click', () => {
+            arePhotoSlotsVisible = !arePhotoSlotsVisible;
+            document.querySelectorAll('.photo-slot').forEach(slot => {
+                slot.classList.toggle('hidden', !arePhotoSlotsVisible);
+            });
+            photoToggleLabel.textContent = arePhotoSlotsVisible ? 'Hide Photo Slots' : 'Show Photo Slots';
+        });
+
+        window.triggerSinglePhotoUpload = function(imgElementId) {
+            activeTargetImgId = imgElementId;
+            singlePhotoUploadInput.value = '';
+            singlePhotoUploadInput.click();
+        };
+
+        singlePhotoUploadInput.addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (file && activeTargetImgId) {
+                const targetImg = document.getElementById(activeTargetImgId);
+                if (targetImg) {
+                    const reader = new FileReader();
+                    reader.onload = () => {
+                        if (typeof reader.result === 'string') {
+                            targetImg.src = reader.result;
+                        }
+                    };
+                    reader.readAsDataURL(file);
+                }
+            }
+        });
+
+        /**
+         * ===================================================================
+         * 3. FALLING PETAL SHOWER (HTML5 Canvas)
+         * ===================================================================
+         */
+        const canvas = document.getElementById('petal-canvas');
+        const ctx = canvas.getContext('2d');
+        let petals = [];
+        let animationFrameId = null;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        const PETAL_COLORS = ['#7D2E38', '#9E4752', '#C98A8E', '#EFE4D2', '#6B7D65'];
+
+        class Petal {
+            constructor() { this.reset(true); }
+            reset(initial = false) {
+                this.x = Math.random() * canvas.width;
+                this.y = initial ? -Math.random() * canvas.height * 0.8 - 20 : -25;
+                this.size = 7 + Math.random() * 9;
+                this.speedY = 1.4 + Math.random() * 2.1;
+                this.speedX = (Math.random() - 0.5) * 1.4;
+                this.rotation = Math.random() * Math.PI * 2;
+                this.rotationSpeed = (Math.random() - 0.5) * 0.045;
+                this.swayOffset = Math.random() * Math.PI * 2;
+                this.swaySpeed = 0.02 + Math.random() * 0.02;
+                this.color = PETAL_COLORS[Math.floor(Math.random() * PETAL_COLORS.length)];
+                this.opacity = 0.78 + Math.random() * 0.22;
+                this.flip = Math.random() * Math.PI;
+                this.flipSpeed = 0.03 + Math.random() * 0.03;
+            }
+            update() {
+                this.y += this.speedY;
+                this.swayOffset += this.swaySpeed;
+                this.x += this.speedX + Math.sin(this.swayOffset) * 0.9;
+                this.rotation += this.rotationSpeed;
+                this.flip += this.flipSpeed;
+            }
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate(this.rotation);
+                ctx.scale(1, Math.max(0.25, Math.abs(Math.cos(this.flip))));
+                ctx.globalAlpha = this.opacity;
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.moveTo(0, -this.size);
+                ctx.bezierCurveTo(this.size * 0.95, -this.size * 0.6, this.size * 0.85, this.size * 0.7, 0, this.size);
+                ctx.bezierCurveTo(-this.size * 0.85, this.size * 0.7, -this.size * 0.95, -this.size * 0.6, 0, -this.size);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        function triggerPetalShower(count = 75) {
+            for (let i = 0; i < count; i++) petals.push(new Petal());
+            if (!animationFrameId) animatePetals();
+        }
+
+        function animatePetals() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            for (let i = petals.length - 1; i >= 0; i--) {
+                const p = petals[i];
+                p.update();
+                p.draw();
+                if (p.y > canvas.height + 40) petals.splice(i, 1);
+            }
+            animationFrameId = petals.length > 0 ? requestAnimationFrame(animatePetals) : null;
+        }
+
+        /**
+         * ===================================================================
+         * 4. WAX-SEAL BOUQUET REVEAL + SCROLL TRIGGER
+         * ===================================================================
+         */
+        const waxSealBtn = document.getElementById('wax-seal-btn');
+        const sealHelperText = document.getElementById('seal-helper-text');
+        const bouquetContainer = document.getElementById('bouquet-reveal-container');
+        const showerAgainBtn = document.getElementById('shower-again-btn');
+        let isBouquetUnsealed = false;
+
+        function revealBouquet(withScroll = false) {
+            triggerPetalShower(85);
+            if (!isBouquetUnsealed) {
+                isBouquetUnsealed = true;
+                if (sealHelperText) sealHelperText.textContent = "Tap again anytime for more petals";
+                if (bouquetContainer) {
+                    bouquetContainer.classList.remove('hidden');
+                    requestAnimationFrame(() => {
+                        bouquetContainer.classList.remove('opacity-0');
+                        bouquetContainer.classList.add('opacity-100');
+                    });
+                    if (withScroll) {
+                        setTimeout(() => {
+                            bouquetContainer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                        }, 250);
+                    }
+                }
+            }
+        }
+
+        if (waxSealBtn) waxSealBtn.addEventListener('click', () => revealBouquet(true));
+        if (showerAgainBtn) showerAgainBtn.addEventListener('click', () => triggerPetalShower(70));
+
+        // Gentle scroll-triggered petal accent when reaching bouquet section
+        const bouquetSection = document.getElementById('bouquet-section');
+        if ('IntersectionObserver' in window && bouquetSection) {
+            let hasScrolledToBouquet = false;
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !hasScrolledToBouquet) {
+                        hasScrolledToBouquet = true;
+                        triggerPetalShower(28);
+                    }
+                });
+            }, { threshold: 0.35 });
+            observer.observe(bouquetSection);
+        }
+
+        /**
+         * ===================================================================
+         * 5. SEQUENTIAL KEEPSAKE LETTERS ENGINE
+         * ===================================================================
+         */
+        let currentLetterIndex = 0;
+
+        const letterCard = document.getElementById('letter-card');
+        const letterCounter = document.getElementById('letter-counter');
+        const letterRelation = document.getElementById('letter-relation');
+        const letterGreeting = document.getElementById('letter-greeting');
+        const letterPostmark = document.getElementById('letter-postmark');
+        const letterBody = document.getElementById('letter-body');
+        const letterClosing = document.getElementById('letter-closing');
+        const letterSignature = document.getElementById('letter-signature');
+        const letterPhoto = document.getElementById('letter-photo');
+        const letterPhotoCaption = document.getElementById('letter-photo-caption');
+
+        const prevLetterBtn = document.getElementById('prev-letter-btn');
+        const nextLetterBtn = document.getElementById('next-letter-btn');
+        const nextBtnLabel = document.getElementById('next-btn-label');
+        const letterDots = document.getElementById('letter-dots');
+        const finaleBanner = document.getElementById('finale-banner');
+        const replayLettersBtn = document.getElementById('replay-letters-btn');
+
+        function renderLetter(index, animate = true) {
+            const letter = KEEPSAKE_LETTERS[index];
+            const total = KEEPSAKE_LETTERS.length;
+
+            if (animate) {
+                letterCard.classList.remove('animate-letter-enter');
+                void letterCard.offsetWidth;
+                letterCard.classList.add('animate-letter-enter');
+            }
+
+            letterCounter.textContent = `Letter ${index + 1} of ${total}`;
+            letterRelation.textContent = letter.relation;
+            letterRelation.classList.toggle('hidden', !letter.relation);
+            letterGreeting.textContent = letter.greeting;
+            letterPostmark.textContent = letter.postmark;
+            letterClosing.textContent = letter.closing;
+            letterSignature.textContent = letter.signature;
+            letterPhoto.src = letter.photo;
+            letterPhotoCaption.textContent = letter.photoCaption;
+            letterBody.innerHTML = letter.paragraphs.map(p => `<p>${p}</p>`).join('');
+
+            prevLetterBtn.disabled = index === 0;
+            nextBtnLabel.textContent = index < total - 1 ? "Next" : "Complete Keepsake";
+            nextLetterBtn.classList.remove('hidden');
+            finaleBanner.classList.add('hidden');
+
+            letterDots.innerHTML = KEEPSAKE_LETTERS.map((_, i) => `
+                <button aria-label="Go to letter ${i + 1}"
+                        onclick="jumpToLetter(${i})"
+                        class="h-2.5 rounded-full transition-all cursor-pointer ${
+                            i === index ? 'w-7 bg-burgundy-700' : 'w-2.5 bg-parchment-400 hover:bg-sepia-800/50'
+                        }">
+                </button>
+            `).join('');
+        }
+
+        window.jumpToLetter = function(index) {
+            currentLetterIndex = index;
+            finaleBanner.classList.add('hidden');
+            renderLetter(currentLetterIndex, true);
+        };
+
+        nextLetterBtn.addEventListener('click', () => {
+            if (currentLetterIndex < KEEPSAKE_LETTERS.length - 1) {
+                currentLetterIndex++;
+                renderLetter(currentLetterIndex, true);
+                if (currentLetterIndex === KEEPSAKE_LETTERS.length - 1) triggerPetalShower(35);
+            } else {
+                finaleBanner.classList.remove('hidden');
+                finaleBanner.classList.add('animate-letter-enter');
+                nextLetterBtn.classList.add('hidden');
+                triggerPetalShower(65);
+            }
+        });
+
+        prevLetterBtn.addEventListener('click', () => {
+            if (currentLetterIndex > 0) {
+                currentLetterIndex--;
+                finaleBanner.classList.add('hidden');
+                renderLetter(currentLetterIndex, true);
+            }
+        });
+
+        replayLettersBtn.addEventListener('click', () => {
+            currentLetterIndex = 0;
+            finaleBanner.classList.add('hidden');
+            renderLetter(currentLetterIndex, true);
+            document.getElementById('letters-section').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        renderLetter(0, false);
+
+        /**
+         * ===================================================================
+         * 6. 18-PHOTO LOCKED-IN SEQUENCE & SLIDESHOW ENGINE
+         * ===================================================================
+         */
+        const SLIDESHOW_PHOTOS = [
+            { num: 1, lockedIndex: 0, filename: "2A8A9A77-0782-4AEC-BFAC-BDB883693D99_1_102_o.jpg", chapter: "CHAPTER 01 — First Steps & Laughter", caption: "Baby swaddled sleeping", src: "", matchedFilename: "" },
+            { num: 2, lockedIndex: 1, filename: "94A22899-DAD2-4644-85A2-56C2FF0A431F_1_102_o.jpg", chapter: "CHAPTER 02 — Year Two", caption: "Baby on floral blanket", src: "", matchedFilename: "" },
+            { num: 3, lockedIndex: 2, filename: "5FFE4410-AD2E-423E-9281-0DF4B9A3849D_1_102_o.jpg", chapter: "CHAPTER 03 — Year Three", caption: "Baby in orange beanie", src: "", matchedFilename: "" },
+            { num: 4, lockedIndex: 3, filename: "6316902C-0D8B-4952-AAF9-1C6B126B3768_1_102_o.jpg", chapter: "CHAPTER 04 — Year Four", caption: "Toddler with shaved head", src: "", matchedFilename: "" },
+            { num: 5, lockedIndex: 4, filename: "2989B4FD-EA14-4BE4-A70B-001936396EFE_1_102_o.jpg", chapter: "CHAPTER 05 — Year Five", caption: "Girl in traditional festival attire & headpiece", src: "", matchedFilename: "", objectPosition: "50% 22%" },
+            { num: 6, lockedIndex: 5, filename: "B7CF0AD1-B258-4E92-92C5-FB9F629C76D9_1_102_o.jpg", chapter: "CHAPTER 06 — Year Six", caption: "Girl smiling behind a chocolate birthday cake", src: "", matchedFilename: "", objectPosition: "50% 18%" },
+            { num: 7, lockedIndex: 6, filename: "ECB19663-9911-4FEF-864B-4B83BB34EEAB_1_102_o.jpg", chapter: "CHAPTER 07 — Year Seven", caption: "Little girl flexing with red scarf", src: "", matchedFilename: "" },
+            { num: 8, lockedIndex: 7, filename: "5AC1AD05-479F-4BC9-B728-397B0C436168_1_102_o.jpg", chapter: "CHAPTER 08 — Year Eight", caption: "Smiling in light blue dress", src: "", matchedFilename: "" },
+            { num: 9, lockedIndex: 8, filename: "B3B19209-11C5-4BDA-98B7-F32030C2E603_1_102_o.jpg", chapter: "CHAPTER 09 — Year Nine", caption: "Leaning on silver railing", src: "", matchedFilename: "", objectPosition: "50% 20%" },
+            { num: 10, lockedIndex: 9, filename: "9E9713AF-DD5D-4449-B017-3C4A61B59E61_1_102_o.jpg", chapter: "CHAPTER 10 — Double Digits", caption: "Side profile on balcony in blue attire", src: "", matchedFilename: "", objectPosition: "50% 22%" },
+            { num: 11, lockedIndex: 10, filename: "2C371A3E-B6B3-4981-9371-BA3D6449B1ED_1_105_c.jpeg", chapter: "CHAPTER 11 — Year Eleven", caption: "Playful expression in bathroom", src: "", matchedFilename: "" },
+            { num: 12, lockedIndex: 11, filename: "4D2EE2B5-33EC-47FC-BF51-DA256E095304_1_105_c.jpeg", chapter: "CHAPTER 12 — Year Twelve", caption: "Smiling in straw hat", src: "", matchedFilename: "", objectPosition: "50% 25%" },
+            { num: 13, lockedIndex: 12, filename: "2FC267EF-BA48-473F-897E-AB5CC290E54B_1_102_o.jpg", chapter: "CHAPTER 13 — Thirteen", caption: "Hugged by dad", src: "", matchedFilename: "" },
+            { num: 14, lockedIndex: 13, filename: "B05B0DFA-A139-4A1D-8A9E-C26F489FC24D_1_102_o.jpg", chapter: "CHAPTER 14 — Fourteen", caption: "Smiling with mom in front of dinosaur exhibit", src: "", matchedFilename: "" },
+            { num: 15, lockedIndex: 14, filename: "5D5527DE-B08B-4063-B077-D3C02687CB94_4_5005_c.jpeg", chapter: "CHAPTER 15 — Fifteen", caption: "Outdoor photo with dad and sister", src: "", matchedFilename: "" },
+            { num: 16, lockedIndex: 15, filename: "92E10D49-DEA2-47C0-BCAE-46AB3745A4A2_1_102_o.jpg", chapter: "CHAPTER 16 — Sweet Sixteen", caption: "Golden hour portrait behind window bars", src: "", matchedFilename: "" },
+            { num: 17, lockedIndex: 16, filename: "A18E310A-18A0-4793-B85A-8792E31C04AE_1_102_o.jpg", chapter: "CHAPTER 17 — Seventeen", caption: "Laughing together over Maggi on the floor", src: "", matchedFilename: "" },
+            { num: 18, lockedIndex: 17, filename: "8444A1C3-93E1-4FE4-B2D7-3F170FE24C53_1_102_o.jpg", chapter: "CHAPTER 18 — Happy 18th Birthday, Netu!!", caption: "Smiling by the railing with pine-covered hills behind", src: "", matchedFilename: "" }
+        ];
+
+        const polaroidCardTrigger = document.getElementById('bouquet-polaroid-card');
+        const slideshowModal = document.getElementById('slideshow-modal');
+        const closeSlideshowBtn = document.getElementById('close-slideshow-btn');
+
+        const slideCounterBadge = document.getElementById('slide-counter-badge');
+        const linkedPhotosStatus = document.getElementById('linked-photos-status');
+        const slideImage = document.getElementById('slide-image');
+        const slidePlaceholder = document.getElementById('slide-placeholder');
+        const placeholderNumberBadge = document.getElementById('placeholder-number-badge');
+        const placeholderChapterTitle = document.getElementById('placeholder-chapter-title');
+        const placeholderFilename = document.getElementById('placeholder-filename');
+        const placeholderRelinkBtn = document.getElementById('placeholder-relink-btn');
+        const slideChapterLabel = document.getElementById('slide-chapter-label');
+        const slideCaption = document.getElementById('slide-caption');
+        const slideDotsStrip = document.getElementById('slide-dots-strip');
+        const slideProgressBar = document.getElementById('slide-progress-bar');
+
+        const prevSlideBtn = document.getElementById('prev-slide-btn');
+        const nextSlideBtn = document.getElementById('next-slide-btn');
+        const toggleAutoplayBtn = document.getElementById('toggle-autoplay-btn');
+        const autoplayIcon = document.getElementById('autoplay-icon');
+        const autoplayLabel = document.getElementById('autoplay-label');
+        const skipToLettersBtn = document.getElementById('skip-to-letters-btn');
+
+        const uploadPhotosBtn = document.getElementById('upload-photos-btn');
+        const uploadFolderBtn = document.getElementById('upload-folder-btn');
+        const clearSavedPhotosBtn = document.getElementById('clear-saved-photos-btn');
+        const localPhotosInput = document.getElementById('local-photos-input');
+        const localFolderInput = document.getElementById('local-folder-input');
+        const singleSlideUploadInput = document.getElementById('single-slide-upload');
+        let activeSlideUploadIndex = null;
+        const toggleReorderBtn = document.getElementById('toggle-reorder-btn');
+        const reorderDrawer = document.getElementById('reorder-drawer');
+        const reorderGrid = document.getElementById('reorder-grid');
+        const sortLockedBtn = document.getElementById('sort-locked-btn');
+        let currentSlideIndex = 0;
+        let isAutoplayActive = true;
+        let slideProgressTimer = null;
+        let slideElapsedMs = 0;
+        const SLIDE_DURATION_MS = 3000;
+
+        // ===================================================================
+        // IndexedDB Persistence (saves photos across reloads in the browser)
+        // ===================================================================
+        const PHOTO_DB_NAME = 'netu_18th_scrapbook_photos_db';
+        const PHOTO_STORE_NAME = 'slides';
+
+        function openPhotosDB() {
+            return new Promise((resolve, reject) => {
+                if (!window.indexedDB) {
+                    reject(new Error('IndexedDB not supported'));
+                    return;
+                }
+                const request = indexedDB.open(PHOTO_DB_NAME, 1);
+                request.onupgradeneeded = (e) => {
+                    const db = e.target.result;
+                    if (!db.objectStoreNames.contains(PHOTO_STORE_NAME)) {
+                        db.createObjectStore(PHOTO_STORE_NAME, { keyPath: 'lockedIndex' });
+                    }
+                };
+                request.onsuccess = () => resolve(request.result);
+                request.onerror = () => reject(request.error);
+            });
+        }
+
+        async function saveSlidePhotoToDB(lockedIndex, src, matchedFilename) {
+            try {
+                const db = await openPhotosDB();
+                await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PHOTO_STORE_NAME, 'readwrite');
+                    tx.objectStore(PHOTO_STORE_NAME).put({ lockedIndex, src, matchedFilename });
+                    tx.oncomplete = resolve;
+                    tx.onerror = () => reject(tx.error);
+                });
+            } catch (err) {
+                console.warn('Could not save photo locally:', err);
+            }
+        }
+
+        async function loadAllSavedPhotosFromDB() {
+            try {
+                const db = await openPhotosDB();
+                const records = await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PHOTO_STORE_NAME, 'readonly');
+                    const req = tx.objectStore(PHOTO_STORE_NAME).getAll();
+                    req.onsuccess = () => resolve(req.result || []);
+                    req.onerror = () => reject(req.error);
+                });
+                let restoredCount = 0;
+                records.forEach((rec) => {
+                    const target = SLIDESHOW_PHOTOS.find(p => p.lockedIndex === rec.lockedIndex);
+                    if (target && rec.src) {
+                        target.src = rec.src;
+                        target.matchedFilename = rec.matchedFilename || target.filename;
+                        restoredCount++;
+                    }
+                });
+                updateLinkedStatus();
+                if (restoredCount > 0 && !slideshowModal.classList.contains('hidden')) {
+                    renderSlide(currentSlideIndex);
+                }
+            } catch (err) {
+                console.warn('Could not load saved photos:', err);
+            }
+        }
+
+        async function clearSavedPhotosFromDB() {
+            try {
+                const db = await openPhotosDB();
+                await new Promise((resolve, reject) => {
+                    const tx = db.transaction(PHOTO_STORE_NAME, 'readwrite');
+                    tx.objectStore(PHOTO_STORE_NAME).clear();
+                    tx.oncomplete = resolve;
+                    tx.onerror = () => reject(tx.error);
+                });
+            } catch (err) {
+                console.warn('Could not clear saved photos:', err);
+            }
+            SLIDESHOW_PHOTOS.forEach((p) => {
+                p.src = '';
+                p.matchedFilename = '';
+            });
+            renderSlide(currentSlideIndex);
+            if (reorderDrawer && !reorderDrawer.classList.contains('hidden')) {
+                renderReorderDrawer();
+            }
+        }
+
+        function updateLinkedStatus() {
+            const linkedCount = SLIDESHOW_PHOTOS.filter(p => Boolean(p.src)).length;
+            linkedPhotosStatus.textContent = `${linkedCount} / 18 saved in browser`;
+            if (clearSavedPhotosBtn) {
+                clearSavedPhotosBtn.classList.toggle('hidden', linkedCount === 0);
+            }
+        }
+
+        function renderSlide(index) {
+            const total = SLIDESHOW_PHOTOS.length;
+            currentSlideIndex = ((index % total) + total) % total;
+            slideElapsedMs = 0;
+            if (slideProgressBar) slideProgressBar.style.width = '0%';
+
+            const slide = SLIDESHOW_PHOTOS[currentSlideIndex];
+            const numLabel = String(slide.num).padStart(2, '0');
+
+            slideCounterBadge.textContent = `${currentSlideIndex + 1} / ${total}`;
+            slideChapterLabel.textContent = slide.chapter;
+            slideCaption.textContent = slide.caption;
+
+            if (slide.src) {
+                slideImage.src = slide.src;
+                slideImage.alt = slide.caption;
+                slideImage.style.objectPosition = slide.objectPosition || '50% 50%';
+                slideImage.classList.remove('hidden');
+                slidePlaceholder.classList.add('hidden');
+            } else {
+                slideImage.src = '';
+                slideImage.classList.add('hidden');
+                slidePlaceholder.classList.remove('hidden');
+                placeholderNumberBadge.textContent = `Keepsake #${numLabel} / 18`;
+                placeholderChapterTitle.textContent = slide.caption;
+                placeholderFilename.textContent = slide.filename;
+            }
+
+            if (slideDotsStrip) {
+                slideDotsStrip.innerHTML = SLIDESHOW_PHOTOS.map((p, i) => `
+                    <button type="button"
+                            aria-label="Go to slide ${i + 1}"
+                            onclick="jumpToSlide(${i})"
+                            class="h-2 rounded-full transition-all cursor-pointer ${
+                                i === currentSlideIndex
+                                    ? 'w-5 bg-burgundy-700'
+                                    : p.src
+                                        ? 'w-2 bg-sage-600/80 hover:bg-sage-700'
+                                        : 'w-2 bg-parchment-400 hover:bg-sepia-800/50'
+                            }">
+                    </button>
+                `).join('');
+            }
+
+            updateLinkedStatus();
+            if (reorderDrawer && !reorderDrawer.classList.contains('hidden')) {
+                renderReorderDrawer();
+            }
+        }
+
+        window.jumpToSlide = function(index) { renderSlide(index); };
+
+        function startSlideTimer() {
+            stopSlideTimer();
+            isAutoplayActive = true;
+            autoplayIcon.innerHTML = '&#10074;&#10074;';
+            autoplayLabel.textContent = 'Pause';
+
+            slideProgressTimer = setInterval(() => {
+                if (!isAutoplayActive) return;
+                slideElapsedMs += 50;
+                slideProgressBar.style.width = `${Math.min(100, (slideElapsedMs / SLIDE_DURATION_MS) * 100)}%`;
+                if (slideElapsedMs >= SLIDE_DURATION_MS) advanceToNextSlideOrFinish();
+            }, 50);
+        }
+
+        function stopSlideTimer() {
+            if (slideProgressTimer) {
+                clearInterval(slideProgressTimer);
+                slideProgressTimer = null;
+            }
+        }
+
+        function finishSlideshowAndGoToMessages() {
+            closeSlideshow();
+            const lettersSection = document.getElementById('letters-section');
+            if (lettersSection) {
+                setTimeout(() => {
+                    lettersSection.scrollIntoView({ behavior: 'smooth' });
+                }, 420);
+            }
+        }
+
+        function advanceToNextSlideOrFinish() {
+            if (currentSlideIndex < SLIDESHOW_PHOTOS.length - 1) {
+                renderSlide(currentSlideIndex + 1);
+            } else {
+                finishSlideshowAndGoToMessages();
+            }
+        }
+
+        toggleAutoplayBtn.addEventListener('click', () => {
+            isAutoplayActive = !isAutoplayActive;
+            autoplayIcon.innerHTML = isAutoplayActive ? '&#10074;&#10074;' : '&#9654;';
+            autoplayLabel.textContent = isAutoplayActive ? 'Pause' : 'Resume';
+        });
+
+        prevSlideBtn.addEventListener('click', () => renderSlide(currentSlideIndex - 1));
+        nextSlideBtn.addEventListener('click', () => advanceToNextSlideOrFinish());
+        skipToLettersBtn.addEventListener('click', () => finishSlideshowAndGoToMessages());
+
+        function openSlideshow() {
+            triggerPetalShower(60);
+            renderSlide(0);
+            slideshowModal.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                slideshowModal.classList.remove('opacity-0');
+                slideshowModal.classList.add('opacity-100');
+            });
+            document.body.style.overflow = 'hidden';
+            startSlideTimer();
+        }
+
+        function closeSlideshow() {
+            stopSlideTimer();
+            slideshowModal.classList.remove('opacity-100');
+            slideshowModal.classList.add('opacity-0');
+            document.body.style.overflow = '';
+            setTimeout(() => slideshowModal.classList.add('hidden'), 400);
+        }
+
+        if (polaroidCardTrigger) {
+            polaroidCardTrigger.addEventListener('click', openSlideshow);
+            polaroidCardTrigger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openSlideshow();
+                }
+            });
+        }
+
+        closeSlideshowBtn.addEventListener('click', closeSlideshow);
+        slideshowModal.addEventListener('click', (e) => {
+            if (e.target === slideshowModal) closeSlideshow();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (slideshowModal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeSlideshow();
+            if (e.key === 'ArrowRight') advanceToNextSlideOrFinish();
+            if (e.key === 'ArrowLeft') renderSlide(currentSlideIndex - 1);
+        });
+
+        /**
+         * Normalizes a filename for strict matching by trimming whitespace,
+         * lowercasing, and removing the file extension (.jpg/.jpeg/etc.).
+         */
+        function normalizeFilenameBase(name) {
+            return String(name || '')
+                .trim()
+                .toLowerCase()
+                .replace(/\.[^/.]+$/, '')
+                .replace(/\s+/g, '');
+        }
+
+        /**
+         * Extracts a 1-18 slot number from renamed files such as
+         * "1.jpg", "01.png", "02.jpeg", "photo_3.jpg", "img-12.jpg".
+         */
+        function extractNumericSlot(name) {
+            const base = normalizeFilenameBase(name);
+            const match = base.match(/^(?:photo[_-]?|img[_-]?|pic[_-]?|slide[_-]?)?0*(\d{1,2})$/i);
+            if (!match) return -1;
+            const num = parseInt(match[1], 10);
+            return (num >= 1 && num <= 18) ? num - 1 : -1;
+        }
+
+        /**
+         * Renders the 18-slot Arrange / Reorder grid inside the modal.
+         */
+        function renderReorderDrawer() {
+            if (!reorderGrid) return;
+            reorderGrid.innerHTML = SLIDESHOW_PHOTOS.map((photo, idx) => {
+                const slotLabel = String(idx + 1).padStart(2, '0');
+                const isActive = idx === currentSlideIndex;
+                const displayFile = photo.matchedFilename || photo.filename;
+                return `
+                    <div class="flex items-center gap-2 p-2 rounded-lg border transition ${
+                        isActive
+                            ? 'bg-burgundy-700/10 border-burgundy-700/50'
+                            : 'bg-parchment-50 border-parchment-300'
+                    }">
+                        <button type="button"
+                                onclick="jumpToSlide(${idx})"
+                                class="w-11 h-11 rounded overflow-hidden border border-sepia-800/20 bg-parchment-200 shrink-0 flex items-center justify-center cursor-pointer"
+                                title="Jump to slide ${idx + 1}">
+                            ${photo.src
+                                ? `<img src="${photo.src}" alt="Slot ${idx + 1}" style="object-position: ${photo.objectPosition || '50% 50%'};" class="vintage-photo w-full h-full object-cover">`
+                                : `<span class="font-mono text-[10px] font-bold text-burgundy-700">#${slotLabel}</span>`
+                            }
+                        </button>
+                        <div class="min-w-0 flex-1">
+                            <p class="font-mono text-[10px] font-bold text-burgundy-700 leading-tight">
+                                Slot ${slotLabel} ${photo.src ? '• Linked' : '• Empty'}
+                            </p>
+                            <p class="font-display text-xs text-sepia-900 truncate" title="${photo.caption}">
+                                ${photo.caption}
+                            </p>
+                            <div class="flex items-center gap-2 mt-0.5">
+                                <p class="font-mono text-[9px] text-sepia-800/65 truncate flex-1" title="${displayFile}">
+                                    ${displayFile}
+                                </p>
+                                <button type="button"
+                                        onclick="triggerSingleSlideUpload(${idx})"
+                                        class="font-display text-[10px] font-semibold text-burgundy-700 underline hover:text-burgundy-800 shrink-0 cursor-pointer">
+                                    ${photo.src ? 'Replace' : 'Upload'}
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-1 shrink-0">
+                            <button type="button"
+                                    onclick="moveSlide(${idx}, -1)"
+                                    ${idx === 0 ? 'disabled' : ''}
+                                    aria-label="Move slide ${idx + 1} earlier"
+                                    class="w-6 h-5 rounded border border-sepia-800/25 bg-parchment-100 text-sepia-900 text-[10px] flex items-center justify-center hover:bg-burgundy-700 hover:text-parchment-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer">
+                                &larr;
+                            </button>
+                            <button type="button"
+                                    onclick="moveSlide(${idx}, 1)"
+                                    ${idx === SLIDESHOW_PHOTOS.length - 1 ? 'disabled' : ''}
+                                    aria-label="Move slide ${idx + 1} later"
+                                    class="w-6 h-5 rounded border border-sepia-800/25 bg-parchment-100 text-sepia-900 text-[10px] flex items-center justify-center hover:bg-burgundy-700 hover:text-parchment-50 disabled:opacity-30 disabled:pointer-events-none cursor-pointer">
+                                &rarr;
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        window.moveSlide = function(index, delta) {
+            const target = index + delta;
+            if (target < 0 || target >= SLIDESHOW_PHOTOS.length) return;
+            const temp = SLIDESHOW_PHOTOS[index];
+            SLIDESHOW_PHOTOS[index] = SLIDESHOW_PHOTOS[target];
+            SLIDESHOW_PHOTOS[target] = temp;
+
+            // Keep displayed slide numbers sequential (1..18)
+            SLIDESHOW_PHOTOS.forEach((item, i) => {
+                item.num = i + 1;
+            });
+
+            if (currentSlideIndex === index) currentSlideIndex = target;
+            else if (currentSlideIndex === target) currentSlideIndex = index;
+
+            renderSlide(currentSlideIndex);
+            renderReorderDrawer();
+        };
+
+        function sortSlidesByLockedSequence() {
+            SLIDESHOW_PHOTOS.sort((a, b) => a.lockedIndex - b.lockedIndex);
+            SLIDESHOW_PHOTOS.forEach((item, i) => {
+                item.num = i + 1;
+            });
+            renderSlide(0);
+            renderReorderDrawer();
+        }
+
+        if (toggleReorderBtn && reorderDrawer) {
+            toggleReorderBtn.addEventListener('click', () => {
+                const willShow = reorderDrawer.classList.contains('hidden');
+                reorderDrawer.classList.toggle('hidden', !willShow);
+                if (willShow) renderReorderDrawer();
+            });
+        }
+
+        if (sortLockedBtn) {
+            sortLockedBtn.addEventListener('click', sortSlidesByLockedSequence);
+        }
+
+        /**
+         * Pairs selected local files with SLIDESHOW_PHOTOS in strict order:
+         * 1) Exact filename match (case-insensitive, ignoring whitespace & .jpg/.jpeg extension)
+         * 2) Numeric prefix match (e.g., 1.jpg, 01.jpg, 02.jpeg, photo_3.jpg)
+         * 3) Any unmatched files fill remaining empty slots sequentially (1..18)
+         */
+        function handleLocalPhotoSelection(fileList) {
+            const files = Array.from(fileList || []).filter(f => f.type.startsWith('image/'));
+            if (files.length === 0) return;
+
+            const assigned = new Map();
+            const unmatched = [];
+
+            // Pass 1: Exact normalized filename match
+            files.forEach(file => {
+                const base = normalizeFilenameBase(file.name);
+                const matchIndex = SLIDESHOW_PHOTOS.findIndex(
+                    p => normalizeFilenameBase(p.filename) === base
+                );
+                if (matchIndex !== -1 && !assigned.has(matchIndex)) {
+                    assigned.set(matchIndex, file);
+                } else {
+                    unmatched.push(file);
+                }
+            });
+
+            // Pass 2: Numeric prefix match for remaining files
+            const stillUnmatched = [];
+            unmatched.forEach(file => {
+                const numIdx = extractNumericSlot(file.name);
+                if (numIdx !== -1 && !assigned.has(numIdx)) {
+                    assigned.set(numIdx, file);
+                } else {
+                    stillUnmatched.push(file);
+                }
+            });
+
+            // Pass 3: Fill remaining empty slots sequentially
+            let queueIdx = 0;
+            for (let i = 0; i < SLIDESHOW_PHOTOS.length && queueIdx < stillUnmatched.length; i++) {
+                if (!assigned.has(i)) {
+                    assigned.set(i, stillUnmatched[queueIdx++]);
+                }
+            }
+
+            const pendingReads = [];
+            assigned.forEach((file, idx) => {
+                pendingReads.push(new Promise((resolve) => {
+                    const reader = new FileReader();
+                    reader.onload = () => {
+                        if (typeof reader.result === 'string') {
+                            SLIDESHOW_PHOTOS[idx].src = reader.result;
+                            SLIDESHOW_PHOTOS[idx].matchedFilename = file.name;
+                            saveSlidePhotoToDB(SLIDESHOW_PHOTOS[idx].lockedIndex, reader.result, file.name);
+                        }
+                        resolve();
+                    };
+                    reader.onerror = resolve;
+                    reader.readAsDataURL(file);
+                }));
+            });
+
+            Promise.all(pendingReads).then(() => {
+                renderSlide(currentSlideIndex);
+                if (reorderDrawer && !reorderDrawer.classList.contains('hidden')) {
+                    renderReorderDrawer();
+                }
+                triggerPetalShower(45);
+            });
+        }
+
+        uploadPhotosBtn.addEventListener('click', () => {
+            localPhotosInput.value = '';
+            localPhotosInput.click();
+        });
+
+        uploadFolderBtn.addEventListener('click', () => {
+            localFolderInput.value = '';
+            localFolderInput.click();
+        });
+
+        placeholderRelinkBtn.addEventListener('click', () => {
+            triggerSingleSlideUpload(currentSlideIndex);
+        });
+
+        window.triggerSingleSlideUpload = function(index) {
+            if (typeof index !== 'number' || index < 0 || index >= SLIDESHOW_PHOTOS.length) return;
+            activeSlideUploadIndex = index;
+            singleSlideUploadInput.value = '';
+            singleSlideUploadInput.click();
+        };
+
+        singleSlideUploadInput.addEventListener('change', (e) => {
+            const file = e.target.files && e.target.files[0];
+            if (!file || activeSlideUploadIndex === null) return;
+            const targetIdx = activeSlideUploadIndex;
+            const reader = new FileReader();
+            reader.onload = () => {
+                if (typeof reader.result === 'string') {
+                    SLIDESHOW_PHOTOS[targetIdx].src = reader.result;
+                    SLIDESHOW_PHOTOS[targetIdx].matchedFilename = file.name;
+                    saveSlidePhotoToDB(SLIDESHOW_PHOTOS[targetIdx].lockedIndex, reader.result, file.name);
+                    renderSlide(targetIdx);
+                    if (reorderDrawer && !reorderDrawer.classList.contains('hidden')) {
+                        renderReorderDrawer();
+                    }
+                    triggerPetalShower(20);
+                }
+                activeSlideUploadIndex = null;
+            };
+            reader.readAsDataURL(file);
+        });
+
+        if (clearSavedPhotosBtn) {
+            clearSavedPhotosBtn.addEventListener('click', clearSavedPhotosFromDB);
+        }
+
+        localPhotosInput.addEventListener('change', (e) => handleLocalPhotoSelection(e.target.files));
+        localFolderInput.addEventListener('change', (e) => handleLocalPhotoSelection(e.target.files));
+
+        updateLinkedStatus();
+        loadAllSavedPhotosFromDB();
+    </script>
+</body>
+</html>
